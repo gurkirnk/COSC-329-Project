@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Google OAuth secrets - never commit these
+credentials.json
+token.json
+
+# Generated outputs
+figures/*.png
+!figures/.gitkeep
+mock_calendar.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
