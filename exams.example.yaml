@@ -1,0 +1,14 @@
+# Copy to exams.yaml and edit. Used by `python -m planner.main --live`.
+# The exam date comes from an event titled "... Exam ..." on your main Google
+# calendar when one exists; the date below is only a fallback.
+stress: 6              # current stress, 1-10 self-report
+stress_aversion: 1.0   # lambda in U = u(E) - lambda * c(S)
+
+exams:
+  - name: COSC 329 Final Exam
+    date: 2026-12-10T09:00
+    weights: {A: 0.4, B: 0.3, C: 0.3}   # must sum to 1
+    concepts:
+      A: {name: Bayesian networks, difficulty: Medium, quiz: 72}
+      B: {name: Variable elimination, difficulty: Hard, quiz: 45}
+      C: {name: Decision networks, difficulty: Easy, quiz: 88}
